@@ -11,6 +11,13 @@ version.
 ### What can it be used for?
 Anything you want except most things ...
 
+## How to run?
+
+### You need simply to run command `java -jar target/interpreter-1.0-SNAPSHOT-jar-with-dependencies.jar src/test/resources/FILE_NAME` 
+and instead of FILE_NAME select one of the given files ( they will show if you press TAB button on your keyboard ) for example `java -jar target/interpreter-1.0-SNAPSHOT-jar-with-dependencies.jar src/test/resources/expressions.bf2 `.
+
+You can also run your own bf2 program and run it with the same command and only changing the last path! For example: `java -jar target/interpreter-1.0-SNAPSHOT-jar-with-dependencies.jar C:/my_programm.bf2 `
+
 ## Overview
 
 
